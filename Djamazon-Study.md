@@ -1,1 +1,0 @@
-[https://shinac.pythonanywhere.com/study](https://shinac.pythonanywhere.com/study)
